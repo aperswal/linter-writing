@@ -28,7 +28,7 @@ jupyter = [
 dev = [
   "pytest>=8.3",
   "pytest-cov>=6.0",
-  "ruff>=0.8",
+  "ruff>=0.15.12",
   "mypy>=1.14",
 ]
 
